@@ -1,6 +1,6 @@
 # Terminal Skin para T3 Code
 
-Skin monocromo moderno con estética de terminal y un fondo de estipple sutil.
+Skin monocromo moderno con estética de terminal y una lluvia binaria sutil.
 
 ## Temas
 
@@ -30,4 +30,6 @@ Alternativa: copia el archivo al directorio de temas de T3 Code como `<id>.json`
 
 ## Captura
 
-Pendiente.
+![Terminal Skin — variante clara](assets/terminal-skin-light.png)
+
+Mockup de la variante clara con lluvia de `0` y `1`.
