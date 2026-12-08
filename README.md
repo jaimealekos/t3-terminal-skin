@@ -1,0 +1,33 @@
+# Terminal Skin para T3 Code
+
+Skin monocromo moderno con estética de terminal y un fondo de estipple sutil.
+
+## Temas
+
+- `themes/terminal-skin.json` — neutro
+- `themes/terminal-slate.json` — gris frío
+- `themes/terminal-paper.json` — cálido
+
+Cada tema incluye variante clara y oscura.
+
+## Instalación
+
+1. Abre T3 Code → Ajustes → Temas → **Import theme**.
+2. Pega el contenido JSON de `themes/<tema>.json` y confirma.
+3. Selecciona el tema y alterna claro/oscuro según prefieras.
+
+Alternativa: copia el archivo al directorio de temas de T3 Code como `<id>.json`
+(por ejemplo `terminal-skin.json`).
+
+## Detalles
+
+- Paleta monocroma con acento negro/blanco.
+- Fondo de agujero negro estipulado, con máscara suave detrás del texto.
+- Tipografía monoespaciada en el composer y en el código.
+- Scrollbars, selección, foco y bordes afinados.
+- Respeta `prefers-reduced-motion`.
+- Un único color de señal (rojo apagado) reservado para errores.
+
+## Captura
+
+Pendiente.
